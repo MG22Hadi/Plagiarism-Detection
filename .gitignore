@@ -1,0 +1,84 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Large trained models and checkpoints
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.zip
+*.tar
+*.gz
+*.sqlite
+*.db
+*.mp4
+*.mov
+*.wav
+*.mp3
+*/Fine_Tuning/outputs/
+*/Fine_Tuning/src/outputs/
+*/checkpoints/
+
+# Training and evaluation datasets
+*.csv
+*.arrow
+*.parquet
+*.jsonl
+*/Fine_Tuning/data/
+*/Task1/final_output/
+
+# Local reports and generated test artifacts
+*fusion_broad_report.csv
+*.log
+.coverage
+htmlcov/
+
+# Keep the `كشف الغش` directory focused on source code and lightweight docs.
+# Models, datasets, notebooks, reports, screenshots, and generated artifacts
+# are intentionally excluded from GitHub.
+كشف الغش/**/*.pyc
+كشف الغش/**/*.pyo
+كشف الغش/**/*.pkl
+كشف الغش/**/*.joblib
+كشف الغش/**/*.pt
+كشف الغش/**/*.pth
+كشف الغش/**/*.bin
+كشف الغش/**/*.safetensors
+كشف الغش/**/*.onnx
+كشف الغش/**/*.csv
+كشف الغش/**/*.arrow
+كشف الغش/**/*.parquet
+كشف الغش/**/*.jsonl
+كشف الغش/**/*.json
+كشف الغش/**/*.ipynb
+كشف الغش/**/*.png
+كشف الغش/**/*.jpg
+كشف الغش/**/*.jpeg
+كشف الغش/**/*.gif
+كشف الغش/**/*.webp
+كشف الغش/**/*.docx
+كشف الغش/**/*.pdf
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
