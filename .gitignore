@@ -82,3 +82,8 @@ htmlcov/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Production models required by the backend
+!كشف الغش/backend/best_model_100.pkl
+!كشف الغش/Fine_Tuning/models/pan_minilm_final/
+!كشف الغش/Fine_Tuning/models/pan_minilm_final/**
